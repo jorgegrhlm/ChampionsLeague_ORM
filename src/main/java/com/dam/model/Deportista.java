@@ -3,9 +3,11 @@ package com.dam.model;
 import jakarta.persistence.*;
 import java.time.LocalDate;
 import java.time.Period;
+import java.util.ArrayList;
+import java.util.List;
 
 /*** Esta clase se encarga de gestionar la información de los jugadores.
- * @author Tu Nombre Apellidos
+ * @author Jorge Gomez
  */
 @Entity
 @Table(name = "athletes")
@@ -37,6 +39,9 @@ public class Deportista {
     @ManyToOne
     @JoinColumn(name = "team_id")
     private Equipo equipo;
+
+    @OneToMany(mappedBy = "deportista", cascade = CascadeType.ALL)
+    private List<Transferencia> transferencias = new ArrayList<>();
 
     public Deportista() {
     }

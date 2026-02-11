@@ -4,6 +4,11 @@ import jakarta.persistence.*;
 import java.util.ArrayList;
 import java.util.List;
 
+/*** Esta clase se encarga de gestionar la edición anual de la liga.
+ * @author Tu Jorge Gomez
+ */
+
+
 @Entity
 @Table(name = "seasons")
 public class Temporada {

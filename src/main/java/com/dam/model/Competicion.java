@@ -5,6 +5,11 @@ import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
 
+/*** Esta clase se encarga de definir los datos generales de la competición.
+ * @author Jorge Gomez
+ */
+
+
 @Entity
 @Table(name = "competitions")
 public class Competicion {

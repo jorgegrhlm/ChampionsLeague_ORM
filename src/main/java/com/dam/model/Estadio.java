@@ -3,7 +3,7 @@ package com.dam.model;
 import jakarta.persistence.*;
 
 /*** Esta clase se encarga de representar el estadio.
- * @author Tu Nombre Apellidos
+ * @author Jorge Gomez
  */
 @Entity
 @Table(name = "stadiums")

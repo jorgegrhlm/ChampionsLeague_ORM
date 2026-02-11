@@ -3,7 +3,7 @@ package com.dam.model;
 import jakarta.persistence.*;
 
 /*** Esta clase guarda las estadísticas.
- * @author Tu Nombre Apellidos
+ * @author Jorge Gomez
  */
 @Entity
 @Table(name = "standings_entries")

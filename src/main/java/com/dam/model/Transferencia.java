@@ -4,7 +4,7 @@ import jakarta.persistence.*;
 import java.time.LocalDate;
 
 /*** Esta clase registra fichajes históricos.
- * @author Tu Nombre Apellidos
+ * @author Jorge Gomez
  */
 @Entity
 @Table(name = "transfers")

@@ -4,7 +4,7 @@ import jakarta.persistence.*;
 import java.time.LocalDate;
 
 /*** Esta clase se encarga de representar un enfrentamiento.
- * @author Tu Nombre Apellidos
+ * @author Jorge Gomez
  */
 @Entity
 @Table(name = "matches")

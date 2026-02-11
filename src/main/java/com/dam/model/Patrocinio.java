@@ -3,7 +3,7 @@ package com.dam.model;
 import jakarta.persistence.*;
 
 /*** Esta clase vincula Equipo y Patrocinador.
- * @author Tu Nombre Apellidos
+ * @author Jorge Gomez
  */
 @Entity
 @Table(name = "sponsorships")
