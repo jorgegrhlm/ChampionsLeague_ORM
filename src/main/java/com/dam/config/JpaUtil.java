@@ -14,7 +14,7 @@ public class JpaUtil {
     private static EntityManagerFactory buildEntityManagerFactory() {
         try {
             // recuerda que el persistanceUnitName debe coincidir EXACTAMENTE con el nombre en persistence.xml
-            return Persistence.createEntityManagerFactory("championsLeague_ORM");
+            return Persistence.createEntityManagerFactory("championsleague_orm");
         } catch (Throwable ex) {
             System.err.println("Fallo al crear el EntityManagerFactory inicial." + ex);
             throw new ExceptionInInitializerError(ex);

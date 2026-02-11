@@ -5,7 +5,7 @@
              version="3.0">
 
 
-    <persistence-unit name="championsLeague_ORM" transaction-type="RESOURCE_LOCAL">
+    <persistence-unit name="championsleague_orm" transaction-type="RESOURCE_LOCAL">
         <provider>org.hibernate.jpa.HibernatePersistenceProvider</provider>
 
         <class>com.dam.model.Competicion</class>
@@ -23,7 +23,7 @@
         <properties>
             <!--  Configuración de Conexión JDBC -->
             <property name="jakarta.persistence.jdbc.driver" value="com.mysql.cj.jdbc.Driver"/>
-            <property name="jakarta.persistence.jdbc.url" value="jdbc:mysql://localhost:3306/championsLeague_orm?useSSL=false&amp;serverTimezone=UTC"/>
+            <property name="jakarta.persistence.jdbc.url" value="jdbc:mysql://localhost:3306/championsleague_orm?useSSL=false&amp;serverTimezone=UTC"/>
             <property name="jakarta.persistence.jdbc.user" value="root"/>
             <property name="jakarta.persistence.jdbc.password" value="root"/>
 
@@ -44,12 +44,12 @@
 
 
             <!-- Pool de Conexiones (HikariCP)  -->
-            <property name="hibernate.connection.provider_class" value="org.hibernate.hikaricp.internal.HikariCPConnectionProvider"/>
-            <property name="hibernate.hikari.minimumIdle" value="2"/>
-            <property name="hibernate.hikari.maximumPoolSize" value="10"/>
-            <property name="hibernate.hikari.idleTimeout" value="30000"/>
-            <property name="hibernate.hikari.poolName" value="LigaPool"/>
+            <!-- <property name="hibernate.connection.provider_class" value="org.hibernate.hikaricp.internal.HikariCPConnectionProvider"/>-->
+             <property name="hibernate.hikari.minimumIdle" value="2"/>
+             <property name="hibernate.hikari.maximumPoolSize" value="10"/>
+             <property name="hibernate.hikari.idleTimeout" value="30000"/>
+             <property name="hibernate.hikari.poolName" value="LigaPool"/>
 
-        </properties>
-    </persistence-unit>
-</persistence>
+         </properties>
+     </persistence-unit>
+ </persistence>

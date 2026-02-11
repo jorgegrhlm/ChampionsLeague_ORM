@@ -5,12 +5,13 @@
             <PatternLayout pattern="%d{HH:mm:ss.SSS} [%t] %-5level %logger{36} - %msg%n"/>
         </Console>
     </Appenders>
+
     <Loggers>
-        <!-- Loggers específicos del proyecto -->
-        <Logger name="com.simulacion" level="info" additivity="false">
+
+        <Logger name="com.dam" level="info" additivity="false">
             <AppenderRef ref="Console"/>
         </Logger>
-        <!-- Hibernate Logging (para ver queries si es necesario) -->
+
         <Logger name="org.hibernate.SQL" level="debug" additivity="false">
             <AppenderRef ref="Console"/>
         </Logger>
@@ -18,5 +19,6 @@
         <Root level="error">
             <AppenderRef ref="Console"/>
         </Root>
+
     </Loggers>
 </Configuration>
