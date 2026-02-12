@@ -57,6 +57,7 @@ public class SimulacionService {
         }
 
         logger.info("Calendario generado correctamente (" + numJornadas + " jornadas).");
+
     }
 
     private void crearJornada(int numJornada, Equipo fijo, List<Equipo> rotacion, Temporada temporada, boolean esIda) {

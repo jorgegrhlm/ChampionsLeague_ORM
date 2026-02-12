@@ -34,6 +34,7 @@ public class ClasificacionEntrada {
     @Column(name = "goals_against")
     private int golesContra;
 
+
     public ClasificacionEntrada() {
     }
 

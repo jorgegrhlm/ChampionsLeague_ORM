@@ -18,33 +18,30 @@ public class SimulacionMain {
 
     public static void main(String[] args) {
         try {
-            logger.info(">>> INICIO DE LA TEMPORADA <<<");
-
-            // 1. Cargar Datos
-            CargaDatosIniciales cargador = new CargaDatosIniciales();
-            cargador.cargarDatos();
-
-            // 2. Preparar Servicios
+            // Instanciamos la carga de datos y llamamos al metodo Cargar Datos
+            CargaDatosIniciales cargadorDeDatos = new CargaDatosIniciales();
+            cargadorDeDatos.cargarDatos();
+            // Instanciamos los services
             SimulacionService simulacionService = new SimulacionService();
             FichajesService fichajesService = new FichajesService();
             TemporadaDAO temporadaDAO = new TemporadaDAO();
-
-            // Recuperamos la temporada 2026 creada en la carga
+            System.out.println("---- INICIO DE LA TEMPORADA CHAMPIONS LEAGUE ----");
+            //Creamos la temporada actual
             Temporada temporada2026 = temporadaDAO.buscarPorAnio(2026);
-
-            // 3. Generar Calendario
+            // Simulamos la Liga
             simulacionService.generarCalendario(temporada2026);
-
-            // 4. Jugar la Liga
             simulacionService.simularPartidos(temporada2026);
-
-            // 5. Mercado de Fichajes (Simulación inicio 2027)
             fichajesService.ejecutarMercadoDeFichajes(5);
 
-            logger.info(">>> FIN DE LA TEMPORADA <<<");
+            System.out.println("---- FIN DE LA TEMPORADA. HACIENDO CONSULTAS... ----");
+
+            // Ejecutamos las consultas.
+            ConsultasCompeticion consultas = new ConsultasCompeticion();
+            consultas.ejecutarConsultas();
 
         } catch (Exception e) {
             logger.error("Error fatal en la aplicación", e);
+            e.printStackTrace();
         } finally {
             JpaUtil.close();
         }

@@ -39,20 +39,17 @@ public class CargaDatosIniciales {
         temporada2026.setCompeticion(champions);
         temporadaDAO.guardar(temporada2026);
 
-        // 2. Cargar Equipos
+        // Cargar Equipos
         cargarEquipos(champions);
-
-        // 3. Cargar Jugadores
+        // Cargar Jugadores
         cargarJugadores();
-
-        // 4. Cargar Patrocinadores
+        // Cargar Patrocinadores
         cargarPatrocinios();
-
         System.out.println(">>> CARGA COMPLETA.");
     }
 
     private void cargarEquipos(Competicion competicion) {
-        System.out.println("... Cargando Equipos ...");
+        System.out.println("---> Cargando Equipos ...");
         try (BufferedReader br = new BufferedReader(new FileReader(FILE_EQUIPOS))) {
             String linea;
             while ((linea = br.readLine()) != null) {
@@ -66,7 +63,7 @@ public class CargaDatosIniciales {
                 int capacidad = Integer.parseInt(datos[3].trim());
                 Double presupuesto = Double.parseDouble(datos[4].trim());
 
-                Equipo equipo = new Equipo(nombre, presupuesto);
+                Equipo equipo = new Equipo(nombre, ciudad, presupuesto);
                 equipo.setCompeticion(competicion);
 
                 Estadio estadio = new Estadio(estadioNombre, ciudad, capacidad);
@@ -74,7 +71,6 @@ public class CargaDatosIniciales {
                 estadio.setEquipo(equipo);
 
                 equipoDAO.guardar(equipo);
-
                 // Guardar en memoria para usarlo después
                 mapaEquipos.put(nombre, equipo);
             }

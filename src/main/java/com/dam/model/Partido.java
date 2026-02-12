@@ -69,8 +69,9 @@ public class Partido {
     public Temporada getTemporada() { return temporada; }
     public void setTemporada(Temporada temporada) { this.temporada = temporada; }
 
-    public boolean isJugado() { return jugado; }
+    public boolean getJugado() { return jugado; }
     public void setJugado(boolean jugado) { this.jugado = jugado; }
+
 
     @Override
     public String toString() {

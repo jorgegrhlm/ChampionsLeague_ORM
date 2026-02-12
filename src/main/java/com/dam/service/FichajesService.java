@@ -22,7 +22,7 @@ public class FichajesService {
     private final Random random = new Random();
 
     public void ejecutarMercadoDeFichajes(int numeroFichajes) {
-        System.out.println(">>> INICIANDO MERCADO DE FICHAJES 2027...");
+        System.out.println("-------INICIANDO MERCADO DE FICHAJES 2027 -------...");
 
         List<Equipo> equipos = equipoDAO.listarTodos();
         List<Deportista> todosJugadores = deportistaDAO.listarTodos();

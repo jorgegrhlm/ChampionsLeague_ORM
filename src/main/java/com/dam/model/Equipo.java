@@ -22,6 +22,9 @@ public class Equipo {
     @Column(name = "initial_budget")
     private Double presupuesto;
 
+    @Column(name = "city")
+    private String ciudad;
+
     @ManyToOne
     @JoinColumn(name = "competition_id")
     private Competicion competicion;
@@ -63,8 +66,9 @@ public class Equipo {
     public Equipo() {
     }
 
-    public Equipo(String nombre, Double presupuesto) {
+    public Equipo(String nombre, String ciudad, Double presupuesto) {
         this.nombre = nombre;
+        this.ciudad = ciudad;
         this.presupuesto = presupuesto;
     }
 
@@ -79,6 +83,12 @@ public class Equipo {
     public void setCompeticion(Competicion competicion) { this.competicion = competicion; }
     public Estadio getEstadio() { return estadio; }
     public void setEstadio(Estadio estadio) { this.estadio = estadio; }
+    public String getCiudad() {
+        return ciudad;
+    }
+    public void setCiudad(String ciudad) {
+        this.ciudad = ciudad;
+    }
 
     // Getters y Setters de las listas (Necesarios para JPA)
     public List<Deportista> getDeportistas() { return deportistas; }
