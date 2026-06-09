@@ -27,3 +27,6 @@ Al ejecutar `SimulacionMain`, el sistema:
 - MySQL Connector
 - Log4j2
 - HikariCP
+
+## Autor
+Jorge Gómez — Trabajo Fin de Grado del Ciclo Formativo de Grado Superior en Desarrollo de Aplicaciones Multiplataforma (DAM). Curso 2025/2026.
